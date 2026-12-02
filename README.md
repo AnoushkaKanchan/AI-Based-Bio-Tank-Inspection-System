@@ -1,4 +1,5 @@
-# 🚆 Bio-Toilet Inspection System
+# 🚆 AI-Based-Bio-Tank-Inspection-System
+
 
 An AI-assisted railway inspection platform for Indian Railways that automates bio-toilet inspection by integrating AI detection, NTES coach composition, and intelligent coach mapping.
 
